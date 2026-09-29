@@ -28,7 +28,7 @@ declare -a xdg_dirs=(
 #    pcmanfm lxshortcut xarchiver
 #    abiword org.gnumeric.gnumeric
 #    org.gnome.Evince org.gnome.gedit
-#    org.gnome.eog org.gnome.Totem
+#    org.gnome.eog org.gnome.Totem deadbeef
 #)
 
 # Intermediate setup with native GNOME apps.
@@ -54,13 +54,11 @@ declare -a xdg_dirs=(
 
 # Real-world setup.
 declare -a apps=(
-    firefox-esr org.gnome.Evolution
-    org.signal.Signal org.gnome.Fractal org.gnome.Calls
-    org.gnome.Nautilus org.gnome.FileRoller
-    com.collaboraoffice.Office
-    org.gnome.Papers com.github.johnfactotum.Foliate org.gnome.TextEditor
-    org.gnome.Loupe mpv
-    org.gnome.font-viewer
+    firefox-esr thunderbird
+    pcmanfm lxshortcut xarchiver
+    abiword org.gnumeric.gnumeric
+    org.pwmt.zathura-pdf-mupdf org.gnome.gedit
+    org.gnome.eog mpv deadbeef
 )
 
 # Here's how to override what is set above for any MIME type.
