@@ -24,7 +24,7 @@ declare -a xdg_dirs=(
 
 ## Simple setup using native GTK3 apps.
 #declare -a apps=(
-#    firefox thunderbird
+#    org.mozilla.firefox-esr thunderbird
 #    pcmanfm lxshortcut xarchiver
 #    abiword org.gnumeric.gnumeric
 #    org.gnome.Evince org.gnome.gedit
@@ -55,6 +55,7 @@ declare -a xdg_dirs=(
 # Real-world setup.
 declare -a apps=(
     firefox-esr thunderbird
+    com.beeper.beeper
     pcmanfm lxshortcut xarchiver
     abiword org.gnumeric.gnumeric
     org.pwmt.zathura-pdf-mupdf org.gnome.gedit
@@ -67,11 +68,13 @@ mime_types_with_custom_handlers=(
     application_json
     text_xml
     font_collection
+    application_pdf
 )
 # Define the app handling each MIME type above.
 application_json="org.gnome.TextEditor"
 text_xml="org.gnome.TextEditor"
 font_collection="org.gnome.font-viewer"
+application_pdf="org.pwmt.zathura"
 
 
 # This is where the action begins, no more configuration.
