@@ -54,11 +54,11 @@ declare -a xdg_dirs=(
 
 # Real-world setup.
 declare -a apps=(
-    firefox-esr thunderbird
-    com.beeper.beeper
-    pcmanfm lxshortcut xarchiver
     abiword org.gnumeric.gnumeric
-    org.pwmt.zathura-pdf-mupdf org.gnome.gedit
+    pcmanfm lxshortcut xarchiver
+    org.mozilla.firefox-esr thunderbird
+    com.beeper.beeper
+    org.gnome.Evince org.gnome.gedit
     org.gnome.eog mpv deadbeef
 )
 
@@ -71,10 +71,10 @@ mime_types_with_custom_handlers=(
     application_pdf
 )
 # Define the app handling each MIME type above.
-application_json="org.gnome.TextEditor"
-text_xml="org.gnome.TextEditor"
+application_json="org.gnome.gedit"
+text_xml="org.gnome.gedit"
 font_collection="org.gnome.font-viewer"
-application_pdf="org.pwmt.zathura"
+application_pdf="org.gnome.Evince"
 
 
 # This is where the action begins, no more configuration.
