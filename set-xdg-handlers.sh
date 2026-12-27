@@ -67,12 +67,16 @@ declare -a apps=(
 mime_types_with_custom_handlers=(
     application_json
     text_xml
+    font_ttf
+    font_otf
     font_collection
     application_pdf
 )
 # Define the app handling each MIME type above.
 application_json="org.gnome.gedit"
 text_xml="org.gnome.gedit"
+font_ttf="org.gnome.font-viewer"
+font_otf="org.gnome.font-viewer"
 font_collection="org.gnome.font-viewer"
 application_pdf="org.gnome.Evince"
 
